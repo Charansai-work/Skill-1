@@ -1,0 +1,14 @@
+import React from 'react';
+
+const StudentProfile = ({ name, studentId, age }) => {
+  return (
+    <div style={{ border: '1px solid #ccc', padding: '10px', borderRadius: '5px', width: '200px' }}>
+      <h3>Student Profile</h3>
+      <p><strong>Name:</strong> {name}</p>
+      <p><strong>ID:</strong> {studentId}</p>
+      <p><strong>Age:</strong> {age}</p>
+    </div>
+  );
+};
+
+export default StudentProfile;
